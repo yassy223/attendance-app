@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #1e293b;
+  --primary: #3b82f6;
+  --primary-dark: #2563eb;
+  --status-present: #22c55e;
+  --status-present-bg: #f0fdf4;
+  --status-absent: #ef4444;
+  --status-absent-bg: #fef2f2;
+  --status-late: #eab308;
+  --status-late-bg: #fefce8;
+  --status-early-leave: #3b82f6;
+  --status-early-leave-bg: #eff6ff;
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --muted: #64748b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-status-present: var(--status-present);
+  --color-status-present-bg: var(--status-present-bg);
+  --color-status-absent: var(--status-absent);
+  --color-status-absent-bg: var(--status-absent-bg);
+  --color-status-late: var(--status-late);
+  --color-status-late-bg: var(--status-late-bg);
+  --color-status-early-leave: var(--status-early-leave);
+  --color-status-early-leave-bg: var(--status-early-leave-bg);
+  --color-card-bg: var(--card-bg);
+  --color-card-border: var(--card-border);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #e2e8f0;
+    --primary: #60a5fa;
+    --primary-dark: #3b82f6;
+    --status-present: #4ade80;
+    --status-present-bg: #052e16;
+    --status-absent: #f87171;
+    --status-absent-bg: #450a0a;
+    --status-late: #facc15;
+    --status-late-bg: #422006;
+    --status-early-leave: #60a5fa;
+    --status-early-leave-bg: #172554;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --muted: #94a3b8;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
